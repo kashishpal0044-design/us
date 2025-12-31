@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>For You ❤️</title>
+
+  <style>
+    body {
+      margin: 0;
+      min-height: 100vh;
+      background: linear-gradient(135deg, #fbc2eb, #a6c1ee);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-family: 'Segoe UI', sans-serif;
+    }
+
+    .letter {
+      background: #ffffff;
+      max-width: 650px;
+      padding: 35px;
+      border-radius: 20px;
+      box-shadow: 0 20px 45px rgba(0,0,0,0.25);
+    }
+
+    h1 {
+      text-align: center;
+      color: #ff4d6d;
+      margin-bottom: 25px;
+    }
+
+    .text {
+      white-space: pre-wrap;
+      line-height: 1.7;
+      color: #333;
+      font-size: 16px;
+      min-height: 300px;
+    }
+
+    .signature {
+      margin-top: 20px;
+      font-weight: bold;
+    }
+
+    .heart {
+      text-align: center;
+      font-size: 34px;
+      margin-top: 20px;
+      animation: beat 1.2s infinite;
+    }
+
+    @keyframes beat {
+      0%,100% { transform: scale(1); }
+      50% { transform: scale(1.25); }
+    }
+
+    audio {
+      display: none;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div class="letter">
+    <h1>My Lovely Dickhead,</h1>
+    <div class="text" id="text"></div>
+    <div class="signature">— Your dumbass</div>
+    <div class="heart">❤️</div>
+  </div>
+
+  <audio autoplay loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/10/30/audio_8f3bfcfe4b.mp3" type="audio/mpeg">
+  </audio>
+
+  <script>
+    const message = `
+From the very first day we talked, something felt different. I felt calm, comfortable, like I had met someone who carried the same energy as mine. We talked so much that day, and without realizing it, you slowly became a part of my everyday happiness.
+
+I won’t lie, I didn’t trust your words at first when you said you loved me. I was scared it was temporary, scared of falling for something that wasn’t real. That’s why I kept asking you to be honest. I warned you again and again not to make me fall if you didn’t mean it.
+
+But somewhere along the way, I did fall.
+
+There was a time when talking to you made my entire day brighter. You had time for me then. You made efforts, and I felt them. Those days feel like gold to me now, precious and rare. I miss that version of us. I miss that version of you.
+
+The day we confessed, I was genuinely happy. I smiled the entire day. Everything heavy inside me went quiet for a while. Even though neither of us fully knew what this feeling was back then, I knew one thing — it was real to me.
+
+When you opened up about your family and your life, I felt trusted. You let me see parts of you no one else had, and that made my feelings grow deeper. If someone looks at our story, it might seem short and simple, but what matters to me is this: my feelings for you never changed.
+
+I tried to move on. I truly did. But I couldn’t. There’s a comfort I feel with you that I can’t explain. Even now.
+
+And now, it’s a new year. A new day.
+
+If somewhere in your heart you still love me, if you still feel even a little of what we once had, then just go for it. Not with fear. Not with overthinking. Not with the weight of situations or your mom standing in between — just with honesty.
+
+I’m not asking for everything.
+Just a little time.
+A little understanding.
+A little softness in the way you talk to me.
+
+That’s all I need.
+
+I want to start this new year with you, with us. Even if it’s imperfect, even if it’s slow. I want to step into this new day holding your hand, even if only in imagination, knowing that you’re with me, that we’re trying.
+
+I love you, Sebastian.
+I never stopped.
+`;
+
+    let i = 0;
+    const speed = 25;
+    const textDiv = document.getElementById("text");
+
+    function typeWriter() {
+      if (i < message.length) {
+        textDiv.innerHTML += message.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+      }
+    }
+
+    typeWriter();
+  </script>
+
+</body>
+</html>
