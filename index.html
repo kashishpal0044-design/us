@@ -123,3 +123,27 @@ I never stopped.
 
 </body>
 </html>
+<style>
+.kiss {
+  position: fixed;
+  bottom: -50px;
+  font-size: 24px;
+  animation: floatUp linear forwards;
+  opacity: 0.8;
+  pointer-events: none;
+}
+
+@keyframes floatUp {
+  0% {
+    transform: translateY(0) scale(0.8);
+    opacity: 0;
+  }
+  20% {
+    opacity: 1;
+  }
+  100% {
+    transform: translateY(-110vh) scale(1.2);
+    opacity: 0;
+  }
+}
+</style>
